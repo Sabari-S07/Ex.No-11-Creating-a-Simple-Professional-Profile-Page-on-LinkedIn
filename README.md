@@ -25,14 +25,15 @@ Click “Add profile section” → “Education.” Enter the school/college/un
 ## Step 7: Adding Experience Details
 Click “Add profile section” → “Experience.” For each role, enter the job title, organisation name, employment type, location, and duration (start date, and “present” if it is a current role), along with a short description of your responsibilities. Add entries in reverse chronological order, with the most recent role first.
 ## Step 8: Adding Skills
-Click “Add profile section” → “Skills” and add relevant skills such as “Artificial Intelligence,” “Machine Learning,” “Teaching,” or “Python,” depending on your field. Adding accurate, specific skills makes the profile easier to find in searches and lets connections endorse those skills.
+Click “Add profile section” → “Skills” and add relevant skills such as “Artificial Intelligence,” “Machine Learning,”  or “Python,” depending on your field. Adding accurate, specific skills makes the profile easier to find in searches and lets connections endorse those skills.
 ## Step 9: Reviewing Profile Strength and Privacy Settings
 LinkedIn shows a “Profile strength” indicator (e.g., Beginner, Intermediate, All-Star) that reflects how complete the profile is. Fill in any remaining suggested sections to improve this rating. Also check Settings → “Visibility” to control what parts of the profile are publicly visible versus visible only to connections.
 ## Step 10: Publishing and Sharing the Profile
 Once all sections are filled in, click “View profile” to see how it appears to others. Click the “Share profile” or “Copy link to profile” option to get a shareable URL, which can be added to a resume, email signature, or ID card for easy access by recruiters, peers, and students.
 ## SAMPLE OUTPUT SCREEN
 The screen below shows a sample completed LinkedIn profile page, illustrating how the name, headline, About section, and Experience section appear once the profile has been filled in.
-<img width="572" height="439" alt="image" src="https://github.com/user-attachments/assets/be7d299c-31c9-49fc-9f8f-63853af11bd6" />
+<img width="896" height="1200" alt="34d1a705-e81d-4e1a-8dad-b1bb6745e3d2" src="https://github.com/user-attachments/assets/2ecfb765-069b-4d71-a703-5f5802d9ca64" />
+
 ## OUTPUT
 A simple, professional LinkedIn profile page is created, containing a profile photo, background banner, headline, About summary, Education, Experience, and Skills sections, and is ready to be shared through a public profile link.
 ## RESULT
